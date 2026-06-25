@@ -1,0 +1,15 @@
+app:
+  name: FOCT Platform
+  layout: wide
+  default_page: home
+
+data:
+  supported_extensions:
+    - .csv
+    - .xlsx
+    - .xls
+    - .json
+
+visualization:
+  default_chart_height: 560
+  default_chart_type: line

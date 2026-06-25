@@ -1,0 +1,15 @@
+data:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  external: data/external
+
+experiments:
+  metadata: experiments/metadata
+  runs: experiments/runs
+  results: experiments/results
+  artifacts: experiments/artifacts
+
+reports:
+  generated: reports/generated
+  templates: reports/templates
